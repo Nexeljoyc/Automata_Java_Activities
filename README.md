@@ -125,7 +125,5 @@ import java.util.*;
         }
     }
 
-Here's my example output for Act2
+DFA_StringAcceptance.java.docx (This was my output or example for LabAct2)
 Disclaimer: I made this with the help of YouTube and Chat GPT
-
-
